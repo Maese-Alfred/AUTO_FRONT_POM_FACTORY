@@ -21,7 +21,7 @@ public class SendKudoStepDefinitions {
     @Steps
     KudosTablePage kudosTablePage;
 
-    @Dado("que el colaborador se encuentra en la página principal")
+    @Dado("que el colaborador se encuentra en la pagina principal")
     public void elColaboradorNavegaALaPaginaPrincipal() {
         navBarPage.open();
     }
